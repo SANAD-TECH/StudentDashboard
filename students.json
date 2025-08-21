@@ -1,0 +1,182 @@
+[
+  {
+    "id": "1",
+    "name": "SARA AXMAD YUSUF",
+    "avatarUrl": "https://i.imgur.com/Lg9Qh1Y.jpg",
+    "gpa": 3.8,
+    "creditHours": 90,
+    "attendance": [true,true,false,true,true,false,true,true,true,false],
+    "activities": ["Technology Club"]
+  },
+  {
+    "id": "2",
+    "name": "NOOR ALI MOHAMED",
+    "avatarUrl": "https://i.imgur.com/7zV6o7P.jpg",
+    "gpa": 3.2,
+    "creditHours": 75,
+    "attendance": [true,true,true,true,true,true,true,true,true,true],
+    "activities": ["Football Club"]
+  },
+  {
+    "id": "3",
+    "name": "AYAN HASSAN ABDI",
+    "avatarUrl": "https://i.imgur.com/6DhZ8cF.jpg",
+    "gpa": 3.6,
+    "creditHours": 80,
+    "attendance": [true,false,true,true,true,true,false,true,true,true],
+    "activities": ["Debate Club"]
+  },
+  {
+    "id": "4",
+    "name": "OMAR FARAH AHMED",
+    "avatarUrl": "https://i.imgur.com/Ee7Z7hM.jpg",
+    "gpa": 2.9,
+    "creditHours": 60,
+    "attendance": [false,true,true,false,true,true,true,true,false,true],
+    "activities": ["Basketball Team"]
+  },
+  {
+    "id": "5",
+    "name": "LEILA ABDIRAHMAN MOHAMED",
+    "avatarUrl": "https://i.imgur.com/k3O6p7N.jpg",
+    "gpa": 3.4,
+    "creditHours": 85,
+    "attendance": [true,true,true,true,true,true,true,false,true,true],
+    "activities": ["Art Club"]
+  },
+  {
+    "id": "6",
+    "name": "ABDULLAHI MOHAMED OSMAN",
+    "avatarUrl": "https://i.imgur.com/Jp6oDwn.jpg",
+    "gpa": 3.1,
+    "creditHours": 72,
+    "attendance": [true,true,true,false,true,true,false,true,true,true],
+    "activities": ["Drama Club"]
+  },
+  {
+    "id": "7",
+    "name": "HODAN MOHAMED ALI",
+    "avatarUrl": "https://i.imgur.com/n4Q8S5X.jpg",
+    "gpa": 3.9,
+    "creditHours": 95,
+    "attendance": [true,true,true,true,true,true,true,true,true,false],
+    "activities": ["Science Club"]
+  },
+  {
+    "id": "8",
+    "name": "MOHAMED ABDI WARSAME",
+    "avatarUrl": "https://i.imgur.com/lD7HkPo.jpg",
+    "gpa": 2.7,
+    "creditHours": 65,
+    "attendance": [true,false,true,true,false,true,true,false,true,true],
+    "activities": ["Chess Club"]
+  },
+  {
+    "id": "9",
+    "name": "NIMO AHMED FARAH",
+    "avatarUrl": "https://i.imgur.com/dpmc1LJ.jpg",
+    "gpa": 3.5,
+    "creditHours": 88,
+    "attendance": [true,true,true,true,true,true,true,true,true,true],
+    "activities": ["Technology Club", "Music Club"]
+  },
+  {
+    "id": "10",
+    "name": "AHMED YUSUF MOHAMUD",
+    "avatarUrl": "https://i.imgur.com/s0Y5VZr.jpg",
+    "gpa": 2.8,
+    "creditHours": 70,
+    "attendance": [false,true,true,true,true,true,false,true,true,false],
+    "activities": ["Football Club"]
+  },
+  {
+    "id": "11",
+    "name": "FADUMO MOHAMED ABDI",
+    "avatarUrl": "https://i.imgur.com/dOYzZfS.jpg",
+    "gpa": 3.7,
+    "creditHours": 89,
+    "attendance": [true,true,true,true,false,true,true,true,true,true],
+    "activities": ["Drama Club"]
+  },
+  {
+    "id": "12",
+    "name": "YASIN OSMAN HASSAN",
+    "avatarUrl": "https://i.imgur.com/1NkKzmr.jpg",
+    "gpa": 3.0,
+    "creditHours": 77,
+    "attendance": [true,true,false,true,true,true,true,false,true,true],
+    "activities": ["Basketball Team"]
+  },
+  {
+    "id": "13",
+    "name": "ASMA ABDULLAHI NOOR",
+    "avatarUrl": "https://i.imgur.com/FLbnjIu.jpg",
+    "gpa": 3.3,
+    "creditHours": 82,
+    "attendance": [true,true,true,true,true,true,true,true,false,true],
+    "activities": ["Art Club", "Science Club"]
+  },
+  {
+    "id": "14",
+    "name": "MUSTAFA ALI ABDI",
+    "avatarUrl": "https://i.imgur.com/rNVV9Pq.jpg",
+    "gpa": 2.6,
+    "creditHours": 68,
+    "attendance": [false,true,true,true,false,true,true,true,true,false],
+    "activities": ["Debate Club"]
+  },
+  {
+    "id": "15",
+    "name": "IFRAH HASSAN OSMAN",
+    "avatarUrl": "https://i.imgur.com/tYqP7hH.jpg",
+    "gpa": 3.9,
+    "creditHours": 96,
+    "attendance": [true,true,true,true,true,true,true,true,true,true],
+    "activities": ["Music Club"]
+  },
+  {
+    "id": "16",
+    "name": "KHALID ABDIRAHMAN MOHAMED",
+    "avatarUrl": "https://i.imgur.com/Fp5u6PH.jpg",
+    "gpa": 3.2,
+    "creditHours": 74,
+    "attendance": [true,false,true,true,true,true,false,true,true,true],
+    "activities": ["Technology Club"]
+  },
+  {
+    "id": "17",
+    "name": "MARYAN OSMAN MOHAMED",
+    "avatarUrl": "https://i.imgur.com/zQ7nD8W.jpg",
+    "gpa": 3.4,
+    "creditHours": 83,
+    "attendance": [true,true,true,true,false,true,true,true,true,true],
+    "activities": ["Science Club"]
+  },
+  {
+    "id": "18",
+    "name": "ALI ABDI YUSUF",
+    "avatarUrl": "https://i.imgur.com/HZcYpI3.jpg",
+    "gpa": 2.9,
+    "creditHours": 71,
+    "attendance": [true,true,false,true,true,true,true,true,false,true],
+    "activities": ["Football Club"]
+  },
+  {
+    "id": "19",
+    "name": "HAFSA AHMED MOHAMED",
+    "avatarUrl": "https://i.imgur.com/DeB9M0M.jpg",
+    "gpa": 3.8,
+    "creditHours": 91,
+    "attendance": [true,true,true,true,true,true,true,true,true,false],
+    "activities": ["Debate Club", "Drama Club"]
+  },
+  {
+    "id": "20",
+    "name": "ABDULKADIR HASSAN FARAH",
+    "avatarUrl": "https://i.imgur.com/Glr4m5u.jpg",
+    "gpa": 3.0,
+    "creditHours": 76,
+    "attendance": [false,true,true,true,true,false,true,true,true,true],
+    "activities": ["Chess Club"]
+  }
+]
